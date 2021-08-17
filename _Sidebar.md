@@ -2,7 +2,7 @@
 <div>
     <h1> 🐶 CRAWLING </h1>
     <ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">nginx</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/module1-crawling-web">WEB</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서버 구조</a></li>
         <ul>
             <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">SUB step1</a></li>
