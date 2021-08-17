@@ -30,8 +30,8 @@
 
 ----------------------------------------
 2. 테스트용 index.html 만들기
-# <html>
-# <body>
-# Hello Nginx with Docker!
-# </body>
-# </html>
+``<html>
+<body>
+Hello Nginx with Docker!
+</body>
+</html>``
