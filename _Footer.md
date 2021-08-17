@@ -3,9 +3,9 @@
 
 --------------------------
 
- # WEB Server 
+ * WEB Server 
      김민지, 강경문
- # WAS Server 
+ * WAS Server 
      우원하, 조상우
 
 
