@@ -8,8 +8,7 @@ network interface controller <br>
 NIC, network interface card, <br>
 network adapter, LAN adapter <br>
 네트워크 인터페이스 컨트롤러, 네트워크 인터페이스 카드, <br>
-네트워크 카드, 이더넷 카드, LAN 카드, 랜 카드 <br>
-위와 같이 불리기도 한다.
+네트워크 카드, 이더넷 카드, LAN 카드, 랜 카드 와 같이 불리기도 한다.
 
 컴퓨터 통신 장치이다.
 컴퓨터끼리 통신하는 데 쓰이는 하드웨어이다.
