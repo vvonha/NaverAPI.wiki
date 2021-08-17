@@ -16,7 +16,7 @@
 <div>
     <h3> 🕸️ WEB </h3>
     <ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx-%EC%84%A4%EC%B9%98,-h">Nginx 설치 및 세팅</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx 설치 및 수정">Nginx 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx%EC%9D%98-%ED%95%84%EC%9A%94%EC%84%B1">Nginx 필요성</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Proxy,-uWSGI(WEB-%EC%9E%85%EC%9E%A5)">Proxy, uWSGI (WEB 입장)</a></li>
     </ul>
