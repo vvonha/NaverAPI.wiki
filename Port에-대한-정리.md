@@ -3,7 +3,7 @@
 
 ![](https://t1.daumcdn.net/cfile/tistory/2606C734596EF9AD2B)
 
-도로에 차선이 여러 개 있는 것처럼, 포트도 여러 개가 있는데요. 이 포트들은 미국의 비영리 사설 기관인 <a href="https://www.icann.org/">ICANN</a>(Internet Corporation for Assigned Names and Numbers)에서 관리하고 있습니다. ICANN은 무려 65,536개에 달하는 포트를 다음과 같이 3종류로 분류하고 있습니다. 
+도로에 차선이 여러 개 있는 것처럼, 포트도 여러 개가 있는데요. 이 포트들은 미국의 비영리 사설 기관인 <a href="https://www.icann.org/">ICANN</a>(Internet Corporation for Assigned Names and Numbers)에서 관리하고 있습니다. <a href="https://www.icann.org/">ICANN</a>은 무려 65,536개에 달하는 포트를 다음과 같이 3종류로 분류하고 있습니다. 
 
 ### 포트의 분류
 0 ~ 1023: 잘 알려진 포트(Well Known Ports)
