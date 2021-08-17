@@ -28,4 +28,5 @@ services:
 **`command`**  
 `docker compose up`  
 ![image](https://user-images.githubusercontent.com/64326977/129666703-dbe21d83-3b0a-436d-89df-f19b9cd6a0c2.png)  
-`docker compose down`
+`docker compose down`  
+![image](https://user-images.githubusercontent.com/64326977/129666801-645a1867-8c58-439e-aadd-a1534181d884.png)  
