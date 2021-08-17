@@ -26,8 +26,6 @@
 * Web Server의 예
 > * Ex) Apache Server, Nginx, IIS(Windows 전용 Web 서버) 등
 
-***
-
 ### 2) WAS(Web Application Server)
 * WAS의 개념
 > * DB 조회나 다양한 로직 처리를 요구하는 동적인 컨텐츠를 제공하기 위해 만들어진 Application Server
@@ -50,8 +48,6 @@
 
 * WAS의 예
 > * Ex) Tomcat, JBoss, Jeus, Web Sphere 등
-
-***
 
 ### 3) Web Service Architecture
 ![image](https://user-images.githubusercontent.com/52514883/129668374-1bbd7cb9-ee5f-43ae-8eb6-351071488ffb.png)
