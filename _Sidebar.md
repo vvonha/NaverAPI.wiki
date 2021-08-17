@@ -30,7 +30,7 @@
             <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">get 방식</a></li>
             <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">post 방식</a></li>
         </ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">port에 대한 정리</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">Port에 대한 정리</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WAS 입장)</a></li>
     </ul>
     <h1> 🐳 Docker </h1>
