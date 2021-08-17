@@ -1,6 +1,4 @@
 `Docker Desktop - Setting - Experimental Features - Use Docker Compose V2`
 <a href="url"><img src="https://i0.wp.com/www.docker.com/blog/wp-content/uploads/2021/06/Screen-Shot-2021-06-29-at-2.17.03-PM.png" align="left" width="720" ></a>
-
-<p>![Alt text](C:/Users/user/Documents/git wiki/docker_compose_version.PNG)</p>
-
-<p>![Alt text](C:\Users\user\Documents\git wiki\docker_compose_version.PNG)</p>
+`Check Docker, Docker Compose Version`
+<a>![docker_compose_version](https://user-images.githubusercontent.com/64326977/129655182-7a8cdd14-43fc-4829-b336-dbd25da6a954.PNG)</a>
