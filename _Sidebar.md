@@ -18,7 +18,7 @@
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">nginx 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">nginx 사용하는 이유</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WEB 입장)</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">Proxy, uWSGI(WEB 입장)</a></li>
     </ul>
     <h1> 🌐 WAS </h1>
     <ul>
