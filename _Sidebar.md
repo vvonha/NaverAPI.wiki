@@ -31,7 +31,7 @@
             <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/HTTP---POST-%EB%B0%A9%EC%8B%9D">post 방식</a></li>
             <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/HTTP---GET-POST-%EB%B0%A9%EC%8B%9D-%EC%B0%A8%EC%9D%B4">get, post 방식의 차이</a></li>
         </ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">Port에 대한 정리</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Port%EC%97%90-%EB%8C%80%ED%95%9C-%EC%A0%95%EB%A6%AC">Port에 대한 정리</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WAS 입장)</a></li>
     </ul>
     <h3> 🐳 Docker </h3>
