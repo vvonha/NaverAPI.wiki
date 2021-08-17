@@ -7,13 +7,17 @@ WSGI(Web Server Gateway Interface) :
 표준 인터페이스는 여러 웹 서버에서 WSGI를 지원하는 응용 프로그램을 쉽게 사용할 수 있도록 합니다.
 ```
 
-WSGI라는 규칙에 대해 좀 더 알아보자면, 기본적으로 웹 서버는 HTTP 형식의 요청을 받아서 처리한 뒤 응답해주는 기능을 한다. 이와 같은 처리는 1차 적으로 nginx를 통해 이루어지며, 서버에서 처리해야 할 작업이 있다면 Flask와 같은 WAS(Web Application Server)가 필요하다. 하지만 Flask는 python으로 이루어져 있기 때문에 HTTP 요청을 이해할 수 없는데, 이때 uWSGI와 같은 소프트웨어가 필요한 것이다. 즉, 파이썬 어플리케이션이 웹 서버와 통신하기 위한 명세라고 보면 된다.
+WSGI라는 규칙에 대해 좀 더 알아보자면, 기본적으로 웹 서버는 HTTP 형식의 요청을 받아서 처리한 뒤 응답해주는 기능을 한다. 
+이와 같은 처리는 1차 적으로 nginx를 통해 이루어지며, 서버에서 처리해야 할 작업이 있다면 Flask와 같은 WAS 서버가 필요하다. 
+하지만 Flask는 python으로 이루어져 있기 때문에 HTTP 요청을 이해할 수 없는데, 이때 uWSGI와 같은 소프트웨어가 필요한 것이다. 
+즉, 파이썬 어플리케이션이 웹 서버와 통신하기 위한 명세라고 보면 된다.
 ##### 정리하면, 파이썬 어플리케이션이 웹 서버와 통신하기 위한 명세가 WSGI인 것이다.
 
-uWSGI는 일종의 어플리케이션 컨테이너(Application Container)로서 동작한다고 볼 수 있다. 
+uWSGI는 일종의 어플리케이션 컨테이너(Application Container)로서 작동한다고 볼 수 있다. 
 적재한 Application(Django)을 실행만 시켜주는 역할을 하기 때문이다.
 
-최종적으로 Django가 돌아가는 환경을 그려보면 아래와 같을 것이다.
+##### 최종적으로 Django가 돌아가는 환경을 그려보면 아래와 같을 것이다.
+![](https://media.vlpt.us/images/yh20studio/post/3bc096a5-6e43-4403-8564-361c475654ea/52%EB%B2%88%EC%9E%90%EC%82%B0%202333%E3%85%87%E3%84%B4%E3%85%87.png)
 
 `Client <-> Nginx <-> uWSGI <-> Django`
 uWSGI와 WSGI에 대해서 알아봤으니 Django와 uWSGI를 연동하는 방법에 대해서 알아보자.
