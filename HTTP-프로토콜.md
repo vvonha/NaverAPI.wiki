@@ -55,6 +55,7 @@ and then return 쿠키 to 클라이언트 -> 이와 같은 형태가 된다.
 
 ## URI(Uniform Resource Identifiers)
 ![](https://www.charlezz.com/wordpress/wp-content/uploads/2021/02/www.charlezz.com-uri-url-uri-url-300x300.png)
+
 클라이언트 소프트웨어(IE, Chrome, Firefox, Safari ...)는 URI를 이용하여 자원의 위치를 찾는다. 
 URI는 HTTP와는 독립된 다른 체계다. 
 HTTP는 전송 프로토콜이고, URI는 자원의 위치를 알려주기 위한 프로토콜이다. 
