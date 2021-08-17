@@ -9,6 +9,7 @@
   (호스트의 8080포트와 Nginx 컨테이너 80포트를 연결)
 ![](http://media.vlpt.us/images/latte_h/post/af0b8834-76ce-4cd4-880b-01bc11fffe5a/image.png)
 
+
   # 명령어 확인
 >  --name : 컨테이너 이름 지정
 >  -v : local에 있는 파일을 nginx 컨테이너 안의 파일과 mount
