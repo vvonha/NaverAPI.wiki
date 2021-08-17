@@ -11,14 +11,8 @@ wsgi는 CGI(Common Gateway Interface)의 일종으로, web이 이제 막 걸음�
 ![](https://blog.kakaocdn.net/dn/mfLwF/btqE7Bnt0Gm/KgxPiess78FAfa4oPkXkh0/img.png)
 
 Flask가 적용되는 대부분의 서버들은 위와 같은 형태로 구성이 되어있다.
-
 즉, Nginx, wsgi, Flask 가 서로 통신하며 서비스를 처리한다.
-
 엔드포인트가 Request를 NGINX로 보내면, wsgi에게 소켓으로 해당 명령을 전달 해준다.
 
-마찬가지로 wsgi는 전달 받은 명령을 Flask에 전송 해 주고, 처리결과를 역순으로 반환한다.
-
+마찬가지로 wsgi는 전달 받은 명령을 Flask에 전송 해 주고, 처리 결과를 역순으로 반환한다.
 Nginx - wsgi - Flask로 묶여있지만, wsgi까지만 사용 할 수 있다.
-
-Flask 시작
-...
