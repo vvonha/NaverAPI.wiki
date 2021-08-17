@@ -21,16 +21,21 @@
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서버 구조</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step3</a></li>
     </ul>
+
     <h1> 🌐 WAS </h1>
     <ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step1</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step2</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step3</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">python 3.8 설치 및 세팅</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">flask 설치 및 세팅</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">flask 사용하는 이유</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">http 프로토콜</a></li>
         <ul>
-            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">SUB step1</a></li>
-            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">SUB step2</a></li>
+            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">get 방식</a></li>
+            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">post 방식</a></li>
         </ul>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">port에 대한 정리</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WAS측)</a></li>
     </ul>
+
     <h1> 🐳 Docker </h1>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step1</a></li>
