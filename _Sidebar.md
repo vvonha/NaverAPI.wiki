@@ -14,13 +14,13 @@
 </div>
 <h2> Module #02 </h2>
 <div>
-    <h3> 🖧 WEB </h3>
+    <h3> 🕸️ WEB </h3>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx-%EC%84%A4%EC%B9%98,-h">Nginx 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx%EC%9D%98-%ED%95%84%EC%9A%94%EC%84%B1">Nginx 필요성</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Proxy,-uWSGI(WEB-%EC%9E%85%EC%9E%A5)">Proxy, uWSGI (WEB 입장)</a></li>
     </ul>
-    <h3> 🌐 WAS </h3>
+    <h3> 🌶️ WAS </h3>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/python-3.8-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%B8%ED%8C%85">python 3.8 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Python-%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%97%90-Flask-%EB%B0%8F-uWSGI-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%B8%ED%8C%85">Python에 flask, uWSGI 설치 및 세팅</a></li>
