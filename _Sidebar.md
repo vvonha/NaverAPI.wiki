@@ -1,4 +1,4 @@
-<h1> <a href="https://github.com/WonhaWoo/NaverAPI/wiki/">NaverAPI Wiki</a> </h1>
+<h1> <a href="https://github.com/WonhaWoo/NaverAPI/wiki">NaverAPI Wiki</a> </h1>
 
 <h2> Module #01 </h2>
 <div>
