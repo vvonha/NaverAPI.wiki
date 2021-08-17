@@ -1,6 +1,7 @@
 **`Docker Compose?`**  
 > 다중 컨테이너 도커 애플리케이션을 정의하고 동작하게 해주는 툴이다.  
-> YAML 파일로 작성되어지며 작성된 yaml 파일을 읽어 들여 모든 서비스에 대한 생성 및 시작을 하나의 명령어로 실행할 수 있다.
+> YAML 파일로 작성되어지며 작성된 yaml 파일을 읽어 들여  
+> 모든 서비스에 대한 생성 및 시작을 하나의 명령어로 실행할 수 있다.
 
 **`Docker Desktop - Setting - Experimental Features - Use Docker Compose V2`**
 > <img src="https://i0.wp.com/www.docker.com/blog/wp-content/uploads/2021/06/Screen-Shot-2021-06-29-at-2.17.03-PM.png" width="720" >  
