@@ -78,11 +78,11 @@ https://www.naver.com/news.html이라고 하면 https 프로토콜을 사용할 
 ```
 
 ## URI와 URL의 혼동 방지 Tip
-###URI
+URI란,
 ```
-URI는 특정 리소스를 식별하는 통합 자원 식별자(Uniform Resource Identifier)를 의미한다. 웹 기술에서 사용하는 논리적 또는 물리적 리소스를 식별하는 고유한 문자열 Sequence다.
+URI는 특정 리소스를 식별하는 통합 자원 식별자(Uniform Resource Identifier)를 의미한다. 웹 기술에서 사용하는 논리적 또는 물리적 리소스를 식별하는 고유한 문자열 Sequence이다.
 ```
-###URL
+URL란,
 ```
 URL은 흔히 "웹 주소"라고도 하며, 컴퓨터 네트워크 상에서 리소스가 어디 있는지 알려주기 위한 규약이다. URI의 Subset이다.
 ```
