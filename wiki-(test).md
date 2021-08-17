@@ -8,6 +8,6 @@ wsgi는 CGI(Common Gateway Interface)의 일종으로, web이 이제 막 걸음�
 엔드포인트(End-Point)인 유저 혹은 요청의 주체가 서버에 Request를 보내면, 처리 후 응답해 주는 프로세스이다.
 그 중 가운데에 있는 서버는 물리적 서버의 개념도 있지만, 소프트웨어적인 서버로도 생각 할 수 있다.
 
-https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FmfLwF%2FbtqE7Bnt0Gm%2FKgxPiess78FAfa4oPkXkh0%2Fimg.png
+https://blog.kakaocdn.net/dn/mfLwF/btqE7Bnt0Gm/KgxPiess78FAfa4oPkXkh0/img.png
 
 Flask가 적용되는 대부분의 서버들은 위와 같은 형태로 구성이 되어있다.
