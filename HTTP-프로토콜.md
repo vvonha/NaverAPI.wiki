@@ -61,13 +61,14 @@ Uniform Resource Identifiers 의 줄임로, World Wide Web 상에서 접근하�
 자원은 HTML문서, 이미지, 동영상, 오디오, 텍스트 문서 등 모든 것이 될 수 있다.
 웹페이지의 위치를 나타내기 위해서 사용하는 https://www.dcinside.com/index.php 등이 URI의 예다.
 
-https://www.dcinside.com/index.php 를 분해하여 분석해보자.
+### URL 분석 방법
 ```
+https://www.dcinside.com/index.php 를 분해하여 분석해보자.
 https : 자원에 접근하기 위해서 https 프로토콜을 사용한다.
 www.dcinside.com : 자원의 인터넷 상에서의 위치는 www.dcinside.com이다. 
 도메인은 ip 주소로 변환되므로, ip 주소로 서버의 위치를 찾을 수 있다.
 index.php : 요청할 자원의 이름이다.
 이렇게 "프로토콜", "위치", "자원명"으로 어디에 있던지 자원에 접근할 수 있다.
-https://www.dcinside.com/index.php 이라고 하면 https 프로토콜을 사용할거고 도메인(ip주소)는 이거구 그 ip주소에 있는 index.php를 요청합니다. 
+https://www.dcinside.com/index.php 이라고 하면 https 프로토콜을 사용할 것이고,
+도메인(ip주소)는 이것이고, 그 IP 주소에 있는 index.php를 요청한다는 것으로 정리할 수 있다. 
 ```
-와 같은 뜻이 되는 것이다.
