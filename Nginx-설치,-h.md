@@ -4,7 +4,8 @@
 
 1. Nginx image pull
 ```
-sudo docker pull nginx:latest```
+sudo docker pull nginx:latest
+```
 
 
 
