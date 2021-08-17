@@ -16,14 +16,17 @@
 ![](http://media.vlpt.us/images/latte_h/post/af0b8834-76ce-4cd4-880b-01bc11fffe5a/image.png)
 
 
-  # 명령어 확인
->  --name : 컨테이너 이름 지정
->  -v : local에 있는 파일을 nginx 컨테이너 안의 파일과 mount
->  -d : 백그라운드에서 실행
->  -p : 포트설정( 호스트 포트 : 컨테이너 포트)
-
 4. 프로세스 실행중 확인
   * sudo docker ps
+
+
+   # 명령어 확인
+*  --name : 컨테이너 이름 지정
+*  -v : local에 있는 파일을 nginx 컨테이너 안의 파일과 mount
+*   -d : 백그라운드에서 실행
+*   -p : 포트설정( 호스트 포트 : 컨테이너 포트)
+
+
 
 ----------------------------------------
 2. 테스트용 index.html 만들기
