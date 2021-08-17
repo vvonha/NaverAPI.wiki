@@ -1,13 +1,15 @@
- 1. Nginx image pull
-  * sudo docker pull nginx:latest
+# Ubuntu 환경에서 Nginx 설치 
+
+1. Nginx image pull
+    * sudo docker pull nginx:latest
 
 
- 2. 이미지 확인
-  * sudo docker images
+2. 이미지 확인
+   * sudo docker images
 
 
- 3. 8080:80포트로 nginx 실행
- * docker run -name webserver -d -p 8080:80 nginx:latest
+3. 8080:80포트로 nginx 실행
+   * docker run -name webserver -d -p 8080:80 nginx:latest
   (호스트의 8080포트와 Nginx 컨테이너 80포트를 연결)
 
 
@@ -20,8 +22,8 @@
 >  -d : 백그라운드에서 실행
 >  -p : 포트설정( 호스트 포트 : 컨테이너 포트)
 
- 4. 프로세스 실행중 확인
- * sudo docker ps
+4. 프로세스 실행중 확인
+  * sudo docker ps
 
 ----------------------------------------
 2. 테스트용 index.html 만들기
