@@ -53,6 +53,7 @@ and then return 쿠키 to 클라이언트 -> 이와 같은 형태가 된다.
 ### 두번쨰 요청 시
 클라이언트 request(cookie) to server then 서버는 자신의 DB 조회 and then 로그인여부 확인
 
+![](https://www.charlezz.com/wordpress/wp-content/uploads/2021/02/www.charlezz.com-uri-url-uri-url-300x300.png)
 ## URI(Uniform Resource Identifiers)
 
 클라이언트 소프트웨어(IE, Chrome, Firefox, Safari ...)는 URI를 이용하여 자원의 위치를 찾는다. 
