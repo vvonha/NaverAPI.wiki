@@ -9,9 +9,9 @@
 ***
 
 
- * WEB Server 
+ <h2> WEB Server  <h2>
      -김민지, 강경문
- * WAS Server 
+ <h2> WAS Server <h2>
      -우원하, 조상우
 
 
