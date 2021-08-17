@@ -1,2 +1,6 @@
-![](https://i0.wp.com/www.docker.com/blog/wp-content/uploads/2021/06/Screen-Shot-2021-06-29-at-2.17.03-PM.png?resize=1110%2C675&ssl=1)
-* Docker Desktop - Setting - Experimental Features - Use Docker Compose V2
+`Docker Desktop - Setting - Experimental Features - Use Docker Compose V2`
+<a href="url"><img src="https://i0.wp.com/www.docker.com/blog/wp-content/uploads/2021/06/Screen-Shot-2021-06-29-at-2.17.03-PM.png" align="left" width="720" ></a>
+
+<p>![Alt text](C:/Users/user/Documents/git wiki/docker_compose_version.PNG)</p>
+
+<p>![Alt text](C:\Users\user\Documents\git wiki\docker_compose_version.PNG)</p>
