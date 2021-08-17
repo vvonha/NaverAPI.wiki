@@ -10,7 +10,7 @@
 Request와 Response를 중개하는 리버스 프록시 서버로 동작하게 할 수 있다.
 프록시(Nginx)를 두는 이유는 request에 대한 버퍼링이 있기 때문이다. 
 
-![](http://blog.kakaocdn.net/dn/bpfLOo/btqDsbQ6xwZ/VFH0kIGFcWqAkW04MJQVG0/img.png)
+![](https://github.com/ParkJiwoon/PrivateStudy/raw/master/images/reverse-proxy.png)
 
 
 클라이언트가 직접 App 서버에 직접 요청하는 경우, 프로세스 1개가 응답 대기 상태가 되어야만 한다. 
@@ -22,15 +22,20 @@ Request와 Response를 중개하는 리버스 프록시 서버로 동작하게 �
 
 # Reverse Proxy / Forward Froxy
 
+![](https://github.com/ParkJiwoon/PrivateStudy/raw/master/images/forward-proxy.png)
+
+
 
 >  Forward Proxy 는 클라이언트가 요청하는 End Point 가 실제 서버 도메인이고 프록시는 둘 사이의 통신을 담당해준다.
 >   Reverse Proxy 는 클라이언트가 요청하는 End Point 가 프록시 서버의 도메인이고 실제 서버의 정보는 알 수 없다.
 
 
->  Forward Proxy 는 클라이언트가 감춰진다.
-  요청 받는 서버는 포워드 프록시 서버를 통해서 요청을 받기 때문에 클라이언트의 정보를 알 수 없다.
->  Reverse Proxy 는 반대로 서버가 감춰진다.
-  클라이언트는 리버스 프록시 서버에게 요청하기 때문에 실제 서버의 정보를 알 수가 없다.
+***
+
+*  Forward Proxy 는 클라이언트가 감춰진다.
+   요청 받는 서버는 포워드 프록시 서버를 통해서 요청을 받기 때문에 클라이언트의 정보를 알 수 없다.
+*   Reverse Proxy 는 서버가 감춰진다.
+   클라이언트는 리버스 프록시 서버에게 요청하기 때문에 실제 서버의 정보를 알 수가 없다.
 
 
 
