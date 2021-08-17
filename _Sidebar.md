@@ -23,7 +23,7 @@
     <h1> 🌐 WAS </h1>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">python 3.8 설치 및 세팅</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">Python 이미지에 flask, uWSGI 설치 및 세팅</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">Python에 flask, uWSGI 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">flask 사용하는 이유</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">http 프로토콜</a></li>
         <ul>
