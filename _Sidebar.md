@@ -4,11 +4,11 @@
 <div>
     <h3> 🖥️ CRAWLING </h3>
     <ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/module1-crawling-web">WEB</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서버 구조</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/module1-crawling-web">카테고리 1</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">카테고리 2</a></li>
         <ul>
-            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">SUB step1</a></li>
-            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">SUB step2</a></li>
+            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서브 카테고리 1</a></li>
+            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서브 카테고리 2</a></li>
         </ul>
     </ul>
 </div>
