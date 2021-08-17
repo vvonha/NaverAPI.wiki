@@ -23,13 +23,13 @@ Request와 Response를 중개하는 리버스 프록시 서버로 동작하게 �
 # Reverse Proxy / Forward Froxy
 
 
- >  Forward Proxy 는 클라이언트가 요청하는 End Point 가 실제 서버 도메인이고 프록시는 둘 사이의 통신을 담당해준다.
+>  Forward Proxy 는 클라이언트가 요청하는 End Point 가 실제 서버 도메인이고 프록시는 둘 사이의 통신을 담당해준다.
 >   Reverse Proxy 는 클라이언트가 요청하는 End Point 가 프록시 서버의 도메인이고 실제 서버의 정보는 알 수 없다.
 
 
-* Forward Proxy 는 클라이언트가 감춰진다.
+>  Forward Proxy 는 클라이언트가 감춰진다.
   요청 받는 서버는 포워드 프록시 서버를 통해서 요청을 받기 때문에 클라이언트의 정보를 알 수 없다.
-* Reverse Proxy 는 반대로 서버가 감춰진다.
+>  Reverse Proxy 는 반대로 서버가 감춰진다.
   클라이언트는 리버스 프록시 서버에게 요청하기 때문에 실제 서버의 정보를 알 수가 없다.
 
 
