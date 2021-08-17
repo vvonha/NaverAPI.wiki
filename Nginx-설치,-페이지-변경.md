@@ -17,7 +17,7 @@
 
 
 4. 프로세스 실행중 확인
-  * sudo docker ps
+    * sudo docker ps
 
 
    # 명령어 확인
