@@ -26,6 +26,8 @@
 * Web Server의 예
 > * Ex) Apache Server, Nginx, IIS(Windows 전용 Web 서버) 등
 
+***
+
 ### WAS(Web Application Server)
 * WAS의 개념
 > * DB 조회나 다양한 로직 처리를 요구하는 동적인 컨텐츠를 제공하기 위해 만들어진 Application Server
@@ -55,6 +57,8 @@
 > * Client -> Web Server -> DB
 > * Client -> WAS -> DB
 > * Client -> Web Server -> WAS -> DB
+
+***
 
 * 3번 구조의 동작과정
 > 1. Web Server는 웹 브라우저 클라이언트로부터 HTTP 요청을 받는다.
