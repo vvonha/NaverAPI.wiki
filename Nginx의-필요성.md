@@ -10,7 +10,7 @@
 Request와 Response를 중개하는 프록시 서버로 동작하게 할 수 있다.
 프록시(Nginx)를 두는 이유는 request에 대한 버퍼링이 있기 때문이다. 
 
-![](file:///C:/Users/user/Desktop/sfd.png)
+![](http://blog.kakaocdn.net/dn/bpfLOo/btqDsbQ6xwZ/VFH0kIGFcWqAkW04MJQVG0/img.png)
 
 
 클라이언트가 직접 App 서버에 직접 요청하는 경우, 프로세스 1개가 응답 대기 상태가 되어야만 한다. 
