@@ -23,9 +23,9 @@ Request와 Response를 중개하는 리버스 프록시 서버로 동작하게 �
 
 
 ----------------------------------------------------
-
-                  # Reverse Proxy / Forward Froxy
-
+```
+ Reverse Proxy / Forward Froxy
+```
 ![](https://github.com/ParkJiwoon/PrivateStudy/raw/master/images/forward-proxy.png)
 
 
