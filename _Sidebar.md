@@ -16,9 +16,9 @@
 <div>
     <h1> 🖧 WEB </h1>
     <ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">nginx</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서버 구조</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step3</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">nginx 설치 및 세팅</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">nginx 사용하는 이유</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WEB 입장)</a></li>
     </ul>
     <h1> 🌐 WAS </h1>
     <ul>
@@ -31,7 +31,7 @@
             <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">post 방식</a></li>
         </ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">port에 대한 정리</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WAS측)</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WAS 입장)</a></li>
     </ul>
     <h1> 🐳 Docker </h1>
     <ul>
