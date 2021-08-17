@@ -20,8 +20,7 @@ HTTP는 서버/클라이언트 모델을 따른다.
 
 ### 서버 : 
 클라이언트의 요청을 받아서, 요청을 해석하고 응답을 하는 소프트웨어가 설치된 컴퓨터(Apache, nginx, IIS, lighttpd) 등이 서버 소프트웨어다.
-
-### 웹서버는 보통 표준포트인 80번 포트로 서비스한다.
+cf. 웹서버는 보통 표준포트인 80번 포트로 서비스한다.
 
 ## Connectionless & Stateless
 
@@ -40,7 +39,7 @@ HTTP는 Connectionless 방식으로 작동한다.
 클라이언트의 이전 상태 정보를 알 수 없게 되면, 웹 서비스를 하는데 당장에 문제가 생긴다. 
 클라이언트가 과거에 로그인을 성공하더라도 로그 정보를 유지할 수가 없다. HTTP는 cookie를 이용해서 이 문제를 해결하고 있다.
 
-###Cookie는 클라이언트와 서버의 상태 정보를 담고 있는 정보의 조각들이다. 
+### Cookie는 클라이언트와 서버의 상태 정보를 담고 있는 정보의 조각들이다. 
 로그인을 예로 들자면, 클라이언트가 로그인에 성공하면, 
 서버는 로그인 정보를 자신의 데이터베이스에 저장하고 동일한 값을 cookie형태로 클라이언트에 보낸다. 
 
@@ -64,14 +63,26 @@ Uniform Resource Identifiers 의 줄임로, World Wide Web 상에서 접근하�
 자원은 HTML문서, 이미지, 동영상, 오디오, 텍스트 문서 등 모든 것이 될 수 있다.
 웹페이지의 위치를 나타내기 위해서 사용하는 https://www.dcinside.com/index.php 등이 URI의 예다.
 
-## URI 분석 방법
+## URI 분석 방법 Tip
 ```
-https://www.dcinside.com/index.php 를 분해하여 분석해보자.
+https://www.naver.com/news.html 를 분해하여 분석해보자.
 https : 자원에 접근하기 위해서 https 프로토콜을 사용한다.
-www.dcinside.com : 자원의 인터넷 상에서의 위치는 www.dcinside.com이다. 
+www.naver.com : 자원의 인터넷 상에서의 위치는 www.naver.com이다. 
 도메인은 ip 주소로 변환되므로, ip 주소로 서버의 위치를 찾을 수 있다.
-index.php : 요청할 자원의 이름이다.
+index.html : 요청할 자원의 이름이다.
+
 이렇게 "프로토콜", "위치", "자원명"으로 어디에 있던지 자원에 접근할 수 있다.
-https://www.dcinside.com/index.php 이라고 하면 https 프로토콜을 사용할 것이고,
-도메인(ip주소)는 이것이고, 그 IP 주소에 있는 index.php를 요청한다는 것으로 정리할 수 있다. 
+https://www.naver.com/news.html이라고 하면 https 프로토콜을 사용할 것이고,
+도메인(특정 IP 주소에 부여된 이름)는 이것이고, 그 IP 주소에 있는 news.html를 
+요청한다는 것으로 정리할 수 있다. 
+```
+
+## URI와 URL의 혼동 방지 Tip
+###URI
+```
+URI는 특정 리소스를 식별하는 통합 자원 식별자(Uniform Resource Identifier)를 의미한다. 웹 기술에서 사용하는 논리적 또는 물리적 리소스를 식별하는 고유한 문자열 Sequence다.
+```
+###URL
+```
+URL은 흔히 "웹 주소"라고도 하며, 컴퓨터 네트워크 상에서 리소스가 어디 있는지 알려주기 위한 규약이다. URI의 Subset이다.
 ```
