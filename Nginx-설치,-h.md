@@ -14,7 +14,7 @@ sudo docker images
 
 
 3. 8080:80포트로 nginx 실행
-   ```
+```
 docker run -name webserver -d -p 8080:80 nginx:latest
 ```
   (호스트의 8080포트와 Nginx 컨테이너 80포트를 연결)
@@ -24,7 +24,7 @@ docker run -name webserver -d -p 8080:80 nginx:latest
 
 
 4. 프로세스 실행중 확인
-    ``` 
+``` 
 sudo docker ps
 ```
 
