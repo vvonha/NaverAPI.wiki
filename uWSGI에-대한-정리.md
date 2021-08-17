@@ -22,6 +22,8 @@ uWSGI는 일종의 어플리케이션 컨테이너(Application Container)로서 
 ##### 최종적으로 Django가 돌아가는 환경을 그려보면 아래와 같을 것이다.
 ![](https://media.vlpt.us/images/yh20studio/post/3bc096a5-6e43-4403-8564-361c475654ea/52%EB%B2%88%EC%9E%90%EC%82%B0%202333%E3%85%87%E3%84%B4%E3%85%87.png)
 
+* * *
+
 ### uWSGI 설정 파일 만들기
 확장자는 ini이다. 하나의 머신에 여러 프로젝트를 사용할 수 있으므로 uWSGI를 위한 디렉토리를 만들고,
 설정 파일을 모아서 관리하도록 한다.
@@ -32,4 +34,3 @@ touch /etc/uwsgi/sites/uwsgi.ini
 ```
 apt와 같은 패키지 매니저로 소프트웨어를 설치하는 것처럼 /etc 디렉터리 하위에 폴더를 생성해 주고 설정 파일을 만들었다. 
 보통 uswgi.ini와 같은 이름으로 생성한다.
-```
