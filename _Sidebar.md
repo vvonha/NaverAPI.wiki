@@ -14,13 +14,13 @@
 </div>
 <h1> 모듈2 </h1>
 <div>
-    <h1> 🖧 WEB </h1>
+    <h2> 🖧 WEB </h2>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx-%EC%84%A4%EC%B9%98,-h">Nginx 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx%EC%9D%98-%ED%95%84%EC%9A%94%EC%84%B1">Nginx 필요성</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Proxy,-uWSGI(WEB-%EC%9E%85%EC%9E%A5)">Proxy, uWSGI(WEB 입장)</a></li>
     </ul>
-    <h1> 🌐 WAS </h1>
+    <h2> 🌐 WAS </h2>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/python-3.8-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%B8%ED%8C%85">python 3.8 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Python-%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%97%90-Flask-%EB%B0%8F-uWSGI-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%B8%ED%8C%85">Python에 flask, uWSGI 설치 및 세팅</a></li>
@@ -34,9 +34,9 @@
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">Port에 대한 정리</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">uWSGI(WAS 입장)</a></li>
     </ul>
-    <h1> 🐳 Docker </h1>
+    <h2> 🐳 Docker </h2>
     <ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Docker-Compose">docker compose</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">docker network</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Docker-Compose">Docker Compose</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">Docker Network</a></li>
     </ul>
 </div>
