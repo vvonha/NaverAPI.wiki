@@ -1,3 +1,5 @@
+## Dockerfile에서 Python 이미지 가져오기
+
 이미지를 가져오는 명령어는 다음과 같습니다
 ```
 docker pull 이미지명:태그명
@@ -6,7 +8,7 @@ docker pull 이미지명:태그명
 docker pull python:3.7-alpine
 ```
 
-Dockerfile은 아래와 같습니다.
+### Dockerfile
 ```
 # 가져올 이미지
 FROM python:3.8-slim
@@ -35,7 +37,10 @@ RUN pip install flask
 # 실행 명령어
 CMD ["python", "app.py"]
 ```
-### 추가 내용
+
+* * *
+
+## 추가 내용
 
 테스트를 위한 app.py은 아래와 같습니다.
 ```
