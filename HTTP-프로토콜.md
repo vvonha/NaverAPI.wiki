@@ -51,11 +51,10 @@ and then return 쿠키 to 클라이언트 -> 이와 같은 형태가 된다.
 서버는 cookie 값으로 자신의 데이터베이스를 조회해서 로그인 여부를 확인할 수 있다. 
 
 ### 두번쨰 요청 시
-클라이언트 request(cookie) to server then 서버는 자신의 DB 조회 and then 로그인여부 확인
+클라이언트 request(cookie) to server then 서버는 자신의 DB 조회 and then 로그인 여부 확인
 
-![](https://www.charlezz.com/wordpress/wp-content/uploads/2021/02/www.charlezz.com-uri-url-uri-url-300x300.png)
 ## URI(Uniform Resource Identifiers)
-
+![](https://www.charlezz.com/wordpress/wp-content/uploads/2021/02/www.charlezz.com-uri-url-uri-url-300x300.png)
 클라이언트 소프트웨어(IE, Chrome, Firefox, Safari ...)는 URI를 이용하여 자원의 위치를 찾는다. 
 URI는 HTTP와는 독립된 다른 체계다. 
 HTTP는 전송 프로토콜이고, URI는 자원의 위치를 알려주기 위한 프로토콜이다. 
