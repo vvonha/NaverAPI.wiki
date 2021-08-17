@@ -36,13 +36,3 @@ sudo docker ps
 *   -p : 포트설정( 호스트 포트 : 컨테이너 포트)
 
 
-
-
-***
-
-1. 테스트용 index.html 만들기
-<html>
-<body>
-Hello Nginx with Docker!
-</body>
-</html>
