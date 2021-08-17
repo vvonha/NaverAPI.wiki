@@ -37,6 +37,6 @@
     <h3> 🐳 Docker </h3>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Docker-Compose">Docker Compose</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Docker-Compose">Docker Network</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Docker-Network">Docker Network</a></li>
     </ul>
 </div>
