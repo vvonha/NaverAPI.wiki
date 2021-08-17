@@ -3,9 +3,10 @@
 # Ubuntu 환경에서 Nginx 설치 
 
 1. Nginx image pull
-    ''' 
-sudo docker pull nginx:latest
-'''
+`sudo docker pull nginx:latest`
+
+
+
 
 
 2. 이미지 확인
