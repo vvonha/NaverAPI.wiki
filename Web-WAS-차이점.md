@@ -88,6 +88,6 @@
 
 <p>두 방식의 차이는 Flask를 단독으로 사용 하느냐, 기존 웹서버의 어플리케이션 서버로 연결해서 사용하느냐의 차이이다.</p>
 
-<p>[참고] https://gmlwjd9405.github.io/2018/10/27/webserver-vs-was.html</p>
-<p>[참고] https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=shino1025&logNo=221364012478</p>
-<p>[참고] https://art-it.tistory.com/13</p>
+[참고] https://gmlwjd9405.github.io/2018/10/27/webserver-vs-was.html<br>
+[참고] https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=shino1025&logNo=221364012478<br>
+[참고] https://art-it.tistory.com/13
