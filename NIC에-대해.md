@@ -1,4 +1,5 @@
-<h1>NIC</h1><h3>(랜 카드)</h3>
+<h1>NIC</h1>(랜카드)
+<h3>NIC란?</h3>
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Network_card.jpg/220px-Network_card.jpg)
 
