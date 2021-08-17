@@ -6,8 +6,8 @@
 1. 정적자원과 동적자원의 분리
 이미지나 CSS 같은 정적 resource에 대한 요청들을 Nginx가 맡고, 동적 자원들은 Application 서버에서 맡는다. 이렇게 분할해서 보다 효율적으로 서버를 관리하는 용도
 
-2. Proxy Server로서의 역할
-Request와 Response를 중개하는 프록시 서버로 동작하게 할 수 있다.
+2.Reverse Proxy Server로서의 역할
+Request와 Response를 중개하는 리버스 프록시 서버로 동작하게 할 수 있다.
 프록시(Nginx)를 두는 이유는 request에 대한 버퍼링이 있기 때문이다. 
 
 ![](http://blog.kakaocdn.net/dn/bpfLOo/btqDsbQ6xwZ/VFH0kIGFcWqAkW04MJQVG0/img.png)
