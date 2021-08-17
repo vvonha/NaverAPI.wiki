@@ -7,8 +7,6 @@ HTTP(Hypertext Transfer Protocol)는 인터넷상에서 데이터를 주고 받�
 HTTP는 어떤 종류의 데이터든지 전송할 수 있도록 설계되어 있다. 
 HTTP로 보낼 수 있는 데이터는 HTML문서, 이미지, 동영상, 오디오, 텍스트 문서 등 여러종류가 있다.
 하이퍼텍스트 기반으로(Hypertext) 데이터를 전송하겠다(Transfer) = 링크기반으로 데이터에 접속하겠다는 의미이다.
-
-![](https://madooei.github.io/cs421_sp20_homepage/assets/client-server-1.png)
  
 ## 작동방식
 HTTP는 서버/클라이언트 모델을 따른다. 
@@ -20,6 +18,8 @@ HTTP는 서버/클라이언트 모델을 따른다.
 
 ### 서버 : 
 클라이언트의 요청을 받아서, 요청을 해석하고 응답을 하는 소프트웨어가 설치된 컴퓨터(Apache, nginx, IIS, lighttpd) 등이 서버 소프트웨어다.
+
+![](https://madooei.github.io/cs421_sp20_homepage/assets/client-server-1.png)
 cf. 웹서버는 보통 표준포트인 80번 포트로 서비스한다.
 
 ## Connectionless & Stateless
