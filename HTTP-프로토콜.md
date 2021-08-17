@@ -1,3 +1,5 @@
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbWMQzG%2FbtqN8ZNgng9%2FbBOd1jFqknRpDVNtV3wJqK%2Fimg.png)
+
 ## HTTP 프로토콜이란?
 
 HTTP(Hypertext Transfer Protocol)는 인터넷상에서 데이터를 주고 받기 위한 서버/클라이언트 모델을 따르는 프로토콜이다.
@@ -5,6 +7,8 @@ HTTP(Hypertext Transfer Protocol)는 인터넷상에서 데이터를 주고 받�
 HTTP는 어떤 종류의 데이터든지 전송할 수 있도록 설계되어 있다. 
 HTTP로 보낼 수 있는 데이터는 HTML문서, 이미지, 동영상, 오디오, 텍스트 문서 등 여러종류가 있다.
 하이퍼텍스트 기반으로(Hypertext) 데이터를 전송하겠다(Transfer) = 링크기반으로 데이터에 접속하겠다는 의미이다.
+
+![](https://madooei.github.io/cs421_sp20_homepage/assets/client-server-1.png)
  
 ## 작동방식
 HTTP는 서버/클라이언트 모델을 따른다. 
