@@ -31,7 +31,7 @@
             <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">SUB step2</a></li>
         </ul>
     </ul>
-    <h1> 🐼 Docker </h1>
+    <h1> 🐳 Docker </h1>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step1</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step2</a></li>
