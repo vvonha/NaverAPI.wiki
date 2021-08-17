@@ -1,5 +1,5 @@
 # uWSGI
-### ❓ uWSGI는 무엇일까?
+## ❓ uWSGI는 무엇일까?
 uWSGI란 <a href="https://docs.python.org/ko/3/library/wsgiref.html">WSGI</a>라는 규칙을 따라서 만들어진 소프트웨어이며 정적인 웹 서버(Apache / Nginx)와 python으로 작성된 Web Framework(Flask / Django) 사이의 통신을 도와주는 역할을 한다.
 ```
 WSGI(Web Server Gateway Interface) :
@@ -7,25 +7,21 @@ WSGI(Web Server Gateway Interface) :
 표준 인터페이스는 여러 웹 서버에서 WSGI를 지원하는 응용 프로그램을 쉽게 사용할 수 있도록 합니다.
 ```
 
-그렇다면 WSGI라는 규칙은 무엇일까? 기본적으로 웹 서버는 HTTP 형식의 요청을 받아서 처리한 뒤 응답해주는 기능을 한다. 이와 같은 처리은 1차적으로 nginx를 통해 이루어지며 서버에서 처리해야 할 작업이 있다면 Django와 같은 WAS(Web Application Server)가 필요하다. 하지만 Django는 python으로 이루어져있기 때문에 HTTP 요청을 이해할 수 없는데 이때에 uWSGI와 같은 소프트웨어가 필요한 것이다. 즉, 파이썬 어플리케이션이 웹 서버와 통신하기 위한 명세라고 보면 된다.
+WSGI라는 규칙에 대해 좀 더 알아보자면, 기본적으로 웹 서버는 HTTP 형식의 요청을 받아서 처리한 뒤 응답해주는 기능을 한다. 이와 같은 처리는 1차 적으로 nginx를 통해 이루어지며, 서버에서 처리해야 할 작업이 있다면 Flask와 같은 WAS(Web Application Server)가 필요하다. 하지만 Flask는 python으로 이루어져 있기 때문에 HTTP 요청을 이해할 수 없는데, 이때 uWSGI와 같은 소프트웨어가 필요한 것이다. 즉, 파이썬 어플리케이션이 웹 서버와 통신하기 위한 명세라고 보면 된다.
+##### 정리하면, 파이썬 어플리케이션이 웹 서버와 통신하기 위한 명세가 WSGI인 것이다.
 
-즉, 파이썬 어플리케이션이 웹 서버와 통신하기 위한 명세가 WSGI인 것이다.
-
-uWSGI는 일종의 어플리케이션 컨테이너(Application Container)로써 동작한다고 볼 수 있다. 적재한 Application(Django)을 실행만 시켜주는 역할을 하기 때문이다.
+uWSGI는 일종의 어플리케이션 컨테이너(Application Container)로서 동작한다고 볼 수 있다. 
+적재한 Application(Django)을 실행만 시켜주는 역할을 하기 때문이다.
 
 최종적으로 Django가 돌아가는 환경을 그려보면 아래와 같을 것이다.
 
-```
-Client <-> Nginx <-> uWSGI <-> Django
-```
+`Client <-> Nginx <-> uWSGI <-> Django`
 uWSGI와 WSGI에 대해서 알아봤으니 Django와 uWSGI를 연동하는 방법에 대해서 알아보자.
 
 설치하기
 uwsgi를 설치해야 한다. 파이썬 패키지 관리자로 설치 할 수 있다.
 
-```
-pip install uwsgi
-```
+`pip install uwsgi`
 uwsgi를 입력했을때 실행되었다가 바로 종료된다면 제대로 설치된 것이다.
 
 Django 설정
@@ -39,15 +35,11 @@ ALLOWED_HOSTS=["*"]
 ```
 Django 서버를 돌렸을때 접근 가능한 호스트를 적어준다. 해당하는 IP를 명시적으로 적어도 되고 위와 같이 모든 주소를 받겠다는 표시를 해도 된다. runserver를 통해 제대로 동작하는지 확인한다.
 
-```
-python manage.py runserver
-```
+`python manage.py runserver`
 uWSGI 설정
 uWSGI를 실행하여 Django와 연동해보자.
 
-```
-uwsgi --http :8001 --chdir /home/ubuntu/myproject --module myproject.wsgi
-```
+`uwsgi --http :8001 --chdir /home/ubuntu/myproject --module myproject.wsgi`
 –chdir 옵션에 manage.py가 있는 Django 프로젝트의 경로를 적어준다. –module 옵션은 wsgi 파일을 입력해주면 되는데 프로젝트 이름과 같은 이름으로 적는다. 마지막 –http 옵션은 접속할 포트 번호를 적는다. 즉, 위와 같은 명령을 실행하면 서버의 아이피주소에 8001번 포트를 붙여서 접속할 수 있게된다.
 
 🔥 하지만 가상 환경을 사용 중이라면 추가적인 옵션이 필요하다.
