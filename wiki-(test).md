@@ -16,3 +16,5 @@ Flask가 적용되는 대부분의 서버들은 위와 같은 형태로 구성�
 
 마찬가지로 wsgi는 전달 받은 명령을 Flask에 전송 해 주고, 처리 결과를 역순으로 반환한다.
 Nginx - wsgi - Flask로 묶여있지만, wsgi까지만 사용 할 수 있다.
+
+* <a href=https://github.com/WonhaWoo/NaverAPI/wiki/%EC%9B%B9%EA%B5%AC%EC%A1%B0>웹 구조에 대해</a>
