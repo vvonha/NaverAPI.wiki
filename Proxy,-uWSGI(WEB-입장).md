@@ -10,11 +10,13 @@
 ![image](https://user-images.githubusercontent.com/52514883/129664673-33629d00-4f52-43df-afd0-9acde9699ee2.png)
 
 ***
-* 프록시 방법: Socket 파일로 통신
+### 프록시 방법: Socket 파일로 통신
 ![image](https://user-images.githubusercontent.com/52514883/129665478-5ed06227-8ed6-4be1-8c35-70ddec78ea5b.png)
 ![image](https://user-images.githubusercontent.com/52514883/129665512-fcb1554b-b762-4a2b-b04c-a38aef90c4fa.png)
 
-* Nginx의 default.conf 수정
+***
+
+### Nginx의 default.conf 수정
 ![image](https://user-images.githubusercontent.com/52514883/129663640-070aabd9-466e-47d6-a7ec-70949a038d64.png)
 
 [참고] https://wpgur.tistory.com/76<br>
