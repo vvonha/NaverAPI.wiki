@@ -2,7 +2,7 @@
 
 <h1> 모듈1 </h1>
 <div>
-    <h1> 🖥️ CRAWLING </h1>
+    <h2> 🖥️ CRAWLING </h2>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/module1-crawling-web">WEB</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서버 구조</a></li>
