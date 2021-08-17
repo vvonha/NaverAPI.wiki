@@ -1,17 +1,6 @@
 <h1> <a href="https://github.com/WonhaWoo/NaverAPI/wiki">NaverAPI Wiki</a> </h1>
 
-<h2> Module #01 </h2>
-<div>
-    <h3> 🖥️ CRAWLING </h3>
-    <ul>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/module1-crawling-web">카테고리 1</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">카테고리 2</a></li>
-        <ul>
-            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서브 카테고리 1</a></li>
-            <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서브 카테고리 2</a></li>
-        </ul>
-    </ul>
-</div>
+
 <h2> Module #02 </h2>
 <div>
     <h3> 🕸️ WEB </h3>
