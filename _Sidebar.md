@@ -1,6 +1,6 @@
 <h1> <a href="https://github.com/WonhaWoo/NaverAPI/wiki/">Home</a> </h1>
 
-<h1> 📰 모듈1 </h1>
+<h1> 모듈1 </h1>
 <div>
     <h1> 🖥️ CRAWLING </h1>
     <ul>
@@ -13,15 +13,15 @@
     </ul>
 </div>
 
-<h1> 📰 모듈2 </h1>
+<h1> 모듈2 </h1>
 <div>
-    <h1> 🖥️ WEB </h1>
+    <h1> 🖧 WEB </h1>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">nginx</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">서버 구조</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step3</a></li>
     </ul>
-    <h1> 🐔 WAS </h1>
+    <h1> 🌐 WAS </h1>
     <ul>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step1</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki">step2</a></li>
