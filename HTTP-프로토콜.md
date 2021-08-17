@@ -22,6 +22,8 @@ HTTP는 서버/클라이언트 모델을 따른다.
 ![](https://madooei.github.io/cs421_sp20_homepage/assets/client-server-1.png)
 cf. 웹서버는 보통 표준포트인 80번 포트로 서비스한다.
 
+* * *
+
 ## Connectionless & Stateless
 
 HTTP는 Connectionless 방식으로 작동한다. 
@@ -53,6 +55,8 @@ and then return 쿠키 to 클라이언트 -> 이와 같은 형태가 된다.
 ### 두번쨰 요청 시
 클라이언트 request(cookie) to server then 서버는 자신의 DB 조회 and then 로그인 여부 확인
 
+* * *
+
 ## URI(Uniform Resource Identifiers)
 ![](https://www.charlezz.com/wordpress/wp-content/uploads/2021/02/www.charlezz.com-uri-url-uri-url-300x300.png)
 
@@ -77,6 +81,8 @@ https://www.naver.com/news.html이라고 하면 https 프로토콜을 사용할 
 도메인(특정 IP 주소에 부여된 이름)는 이것이고, 그 IP 주소에 있는 news.html를 
 요청한다는 것으로 정리할 수 있다. 
 ```
+
+* * *
 
 ## URI와 URL의 혼동 방지 Tip
 URI란,
