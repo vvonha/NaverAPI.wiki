@@ -1,4 +1,4 @@
-<div>
+'''
 # 가져올 이미지
 FROM python:3.7-alpine
 
@@ -25,4 +25,4 @@ RUN pip install flask
 
 # 실행 명령어
 CMD ["python", "app.py"]
-</div>
+'''
