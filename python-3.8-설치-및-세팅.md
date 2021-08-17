@@ -9,7 +9,7 @@ docker pull python:3.7-alpine
 Dockerfile은 아래와 같습니다.
 ```
 # 가져올 이미지
-FROM python:3.7-alpine
+FROM python:3.8-slim
 
 # bash를 사용하기 위해 설치
 RUN apk update && \
@@ -35,8 +35,9 @@ RUN pip install flask
 # 실행 명령어
 CMD ["python", "app.py"]
 ```
+### 추가 내용
 
-app.py은 아래와 같습니다.
+테스트를 위한 app.py은 아래와 같습니다.
 ```
 from flask import Flask
 app = Flask(__name__)
@@ -49,20 +50,14 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=3000)
 ```
 
-위 Dockerfile 을 빌드해 봅시다. 빌드 명령어는 아래와 같습니다. -t 옵션은 태그 추가 명령어입니다.
-
-만약,
-1) Docker Hub 에 올리시려면 이미지명 앞에 계정명을 쓰시면 됩니다.
-2) AWS, GCP, Azure에도 이미지 저장 서비스를 제공합니다.
-3) 시작경로 안에 특정 파일 또는 폴더를 제외하고 싶으면, 타겟경로 안에 .dockerignore 파일을 생성해서 제외 하실 것을 추가 해주세요. 규칙은 .gitignore 와 유사합니다.
-
+위 Dockerfile 을 빌드해봅니다.
+빌드 명령어는 아래와 같습니다. -t 옵션은 태그 추가 명령어입니다.
+```
 docker build -t 빌드될_이미지명:태그명 타겟경로
-
 Docker hub 에 올릴 시
-
 docker build -t 계정명/빌드될 이미지명:태그명 시작경로
-
 docker build -t my_python_37:v1 .
+```
 
 아래와 같은 화면이 이미지가 생성 되었습니다.
 ![](http://labs.brandi.co.kr///assets/2021/0120/04.png)
