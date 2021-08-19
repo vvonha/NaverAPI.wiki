@@ -15,7 +15,7 @@
 4.	App의 WSGI 응답을 적절한 http 응답으로 변환
 5.	보안 약점: ex) DOS에 취약 ( Nginx 에서 차단 가능)
 
- *  Nginx 보안 설정
+ *  Nginx 보안 설정 종류
     - SSL 지원    
     - HTTP Method 제한 설정 
     - 웹 서버 버전 노출 제한
