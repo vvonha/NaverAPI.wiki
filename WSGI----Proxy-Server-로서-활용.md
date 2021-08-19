@@ -13,7 +13,7 @@
 2.	WSGI 서버는 많은 요청을 동시에 처리할 수 있도록 설계.
 3.	Nginx에서 들어오는 요청을 Application과 호환되도록 번역
 4.	App의 WSGI 응답을 적절한 http 응답으로 변환
-5.	보안 약점: ex) DOS에 취약 ( Nginx 에서 차단 가능)
+5.	보안 약점: ex) DOS에 취약 -> Nginx 에서 차단 가능
 
  *  Nginx 보안 설정 종류
     - SSL 지원    
