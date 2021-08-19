@@ -1,5 +1,5 @@
 ### [Module2 Flow]
-1. Cliden
+1. Client
 - Web Server로 HTTP 요청
 
 2. Web Server (NginX)
