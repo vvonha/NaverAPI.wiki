@@ -23,7 +23,7 @@
 
 ***
 
-왜 Web server가 직접 Application으로 연결하지 않고 WSGI를 거치는가
+# 왜 Web server가 직접 Application으로 연결하지 않고 WSGI를 거치는가
 1. 유연성
 - 개발자는 웹서버를 바꿔도 웹 어플리케이션의 코드를 수정할 필요가 없다.
 - WSGI를 중간에 바꾸더라도 상관이 없다(Green Unicorn -> uWSGI)
