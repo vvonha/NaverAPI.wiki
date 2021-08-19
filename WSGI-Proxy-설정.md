@@ -1,7 +1,6 @@
 # 구성
-![](![comp](http://user-images.githubusercontent.com/64204025/130020443-2f064d4a-adea-490b-aece-11ed3f78dd82.PNG))
 
-
+![comp](https://user-images.githubusercontent.com/64204025/130020673-cb6cd91d-3369-434e-8965-47c07819f67a.PNG)
 
 
 
