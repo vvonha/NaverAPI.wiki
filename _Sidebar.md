@@ -13,7 +13,6 @@
     </ul>
 </div>
 
-<li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/WSGI----Proxy-Server-%EB%A1%9C%EC%84%9C-%ED%99%9C%EC%9A%A9">WSGI- Proxy활용</a></li>
 
 <h2> Module #02 </h2>
 <div>
