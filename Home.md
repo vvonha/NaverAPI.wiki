@@ -7,7 +7,7 @@
  *  WEB Server : 김민지 , 강경문 
  *  WAS Server : 우원하 , 조상우  
 ***
-<h1> <a href="https://github.com/WonhaWoo/NaverAPI/wiki">NaverAPI Wiki</a> </h1>
+
 
 <div>
     <h3> 🖥️ CRAWLING </h3>
