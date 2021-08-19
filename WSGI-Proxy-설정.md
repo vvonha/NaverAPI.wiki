@@ -1,5 +1,5 @@
-#구성
-
+# 구성
+![](![comp](https://user-images.githubusercontent.com/64204025/130020443-2f064d4a-adea-490b-aece-11ed3f78dd82.PNG))
 
 
 
