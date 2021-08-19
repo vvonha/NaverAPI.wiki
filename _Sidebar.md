@@ -21,8 +21,7 @@
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx 설치 및 수정">Nginx 설치 및 세팅</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Nginx%EC%9D%98-%ED%95%84%EC%9A%94%EC%84%B1">Nginx 필요성</a></li>
         <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Proxy,-uWSGI(WEB-%EC%9E%85%EC%9E%A5)">Proxy, uWSGI (WEB 입장)</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/WSGI----Proxy-Server-%EB%A1%9C%EC%84%9C-%ED%99%9C%EC%9A%A9">WSGI- Proxy활용</a></li>
-        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Proxy-Server(-WSGI)">proxy</a></li>
+        <li><a  href="https://github.com/WonhaWoo/NaverAPI/wiki/Proxy-Server(-WSGI)">Proxy Server</a></li>
     </ul>
     <h3> 🌶️ WAS </h3>
     <ul>
