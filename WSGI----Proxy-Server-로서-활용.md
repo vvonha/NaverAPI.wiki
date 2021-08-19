@@ -1,6 +1,6 @@
 # 구성
 
-![comp](https://user-images.githubusercontent.com/64204025/130020673-cb6cd91d-3369-434e-8965-47c07819f67a.PNG)
+![esfsefes](https://user-images.githubusercontent.com/64204025/130034654-e00974fd-3736-4140-a5c9-5ec60dd0ea07.PNG)
 
 
 
