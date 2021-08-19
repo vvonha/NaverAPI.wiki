@@ -4,8 +4,8 @@
 팀장 : 우원하 
 팀원 : 조상우, 김민지, 강경문 
 ```
- <h2> WEB Server : 김민지 , 강경문 <h2>
- <h2> WAS Server : 우원하 , 조상우  <h2>
+ *  WEB Server : 김민지 , 강경문 
+ *  WAS Server : 우원하 , 조상우  
 ***
 
 </div>
