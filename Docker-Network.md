@@ -19,3 +19,7 @@
 [Docker network driver bridge]
 - 도커에서의 브릿지는 주로 소프트웨어 브릿지를 의미한다. 
 - 이 브릿지는 같은 브릿지에 연결된 컨테이너들끼리의 통신을 할 수 있게 해 주고, 브릿지에 연결되지 않은 컨테이너로부터는 고립시켜주는 역할을 한다.
+
+[참고] https://developerin.tistory.com/18<br>
+[참고] https://jangseongwoo.github.io/docker/docker_container_network/
+[참고] https://mns010.tistory.com/20
