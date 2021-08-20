@@ -111,3 +111,4 @@
 [참고] https://velog.io/@shortdary/nginx-uwsgi<br>
 [참고] https://sgc109.github.io/2020/08/15/python-wsgi/<br>
 [참고] https://paphopu.tistory.com/entry/WSGI%EC%97%90-%EB%8C%80%ED%95%9C-%EC%84%A4%EB%AA%85-WSGI%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80
+[참고] [nginx(proxy), uWSGI 설명](https://velog.io/@shortdary/nginx-uwsgi)
