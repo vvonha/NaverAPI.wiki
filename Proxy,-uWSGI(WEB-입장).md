@@ -10,9 +10,9 @@
 ![image](https://user-images.githubusercontent.com/52514883/129664673-33629d00-4f52-43df-afd0-9acde9699ee2.png)
 
 ***
-### 프록시 방법: Socket 파일로 통신
-![image](https://user-images.githubusercontent.com/52514883/129665478-5ed06227-8ed6-4be1-8c35-70ddec78ea5b.png)
-![image](https://user-images.githubusercontent.com/52514883/129665512-fcb1554b-b762-4a2b-b04c-a38aef90c4fa.png)
+### 프록시 방법: 포트로 통신
+![image](https://user-images.githubusercontent.com/52514883/130376001-74ba1fb2-7562-47b5-9e99-b5bb9dadea65.png)
+![image](https://user-images.githubusercontent.com/52514883/130376023-ccce7d38-8ae6-4cce-aaf8-ea311a2cd5d5.png)
 
 ***
 
