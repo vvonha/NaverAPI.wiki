@@ -15,22 +15,30 @@
 > ![image](https://user-images.githubusercontent.com/64326977/129666484-350ff15d-9612-4526-a84b-ad078fbfb89f.png)  
 > ```python:docker-compose.yml
 > # docker-compose.yml
-> version: '3.4'
-> 
+> version: '3'
 > services:
->         apiserver:
->                 image: apiserver:flask
->                 ports:
->                         - "80:80"
->                         # OR
->                         # - target: 80       # Container Port
->                         #   published: 80    # Public Host OS Port
->                         #   protocol: tcp    # Protocol
->         ubuntu20.04:
->                 image: ubuntu20.04:nginx
->                 ports:
->                         - "443:443"
->         # indent = 8
+>   flask:
+>       build: ./flask
+>       container_name: flask
+>       image: "flask:test"
+>       ports:
+>        - "5000:5000"
+>       networks:
+>       - backend
+>   nginx:
+>       build: ./nginx
+>       container_name: nginx
+>       image: "nginx:test"
+>       ports:
+>        - "80:80"
+>       networks:
+>        - backend
+> 
+> networks:
+>   backend:
+>     driver: bridge
+> 
+>         # indent = 2
 > ```
 
 **`Command`**  
